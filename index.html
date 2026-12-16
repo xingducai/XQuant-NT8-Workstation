@@ -126,6 +126,7 @@
       font-weight: 600;
       font-size: 0.92rem;
       text-decoration: none;
+      text-align: center;
       transition: background 0.15s ease;
     }
     .btn-primary {
@@ -139,6 +140,10 @@
       border: 1px solid var(--border);
     }
     .btn-secondary:hover { background: #f1f5f9; }
+    .btn-full {
+      width: 100%;
+      margin-top: auto;
+    }
 
     .section {
       padding: 40px 0;
@@ -172,6 +177,76 @@
     .card p {
       color: var(--muted);
       font-size: 0.9rem;
+    }
+
+    /* Pricing Cards */
+    .pricing-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .pricing-card.featured {
+      border: 2px solid var(--primary);
+      box-shadow: 0 8px 24px -10px rgba(29, 78, 216, 0.25);
+    }
+    .plan-badge {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--badge-bg);
+      color: var(--primary);
+      border: 1px solid var(--badge-border);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .plan-name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .plan-price {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+    .plan-price span {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .plan-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .plan-list {
+      list-style: none;
+      margin-bottom: 22px;
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+    .plan-list li {
+      padding: 6px 0;
+      border-top: 1px solid #f1f5f9;
+    }
+    .plan-list li:first-child {
+      border-top: none;
+    }
+    .plan-note {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 14px;
     }
 
     .trial-box {
@@ -232,7 +307,8 @@
       </div>
       <nav class="nav-links">
         <a href="#features">Architecture</a>
-        <a href="#trial">Trial License</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#trial">15-Day Trial</a>
         <a href="#disclosure">Risk Disclosure</a>
         <a href="https://github.com/xingducai/XQuant-NT8-Workstation" target="_blank" rel="noopener">GitHub</a>
         <a href="mailto:g19866997794@gmail.com">Support</a>
@@ -253,8 +329,8 @@
         <span class="spec-pill">Slots: 5 Main Overlays + 3 Auto-Scaled Sub-Panels</span>
       </div>
       <div class="cta-group">
-        <a href="#trial" class="btn btn-primary">Request Full-Feature Trial</a>
-        <a href="#disclosure" class="btn btn-secondary">Risk Disclosures</a>
+        <a href="#pricing" class="btn btn-primary">View Pro Licensing</a>
+        <a href="#trial" class="btn btn-secondary">Request 15-Day Trial</a>
       </div>
     </section>
 
@@ -277,16 +353,67 @@
       </div>
     </section>
 
+    <section id="pricing" class="section">
+      <h2 class="section-title">Licensing &amp; Plans</h2>
+      <p class="section-sub">Start with the permanently free charting suite or unlock institutional risk execution and analytics with a Pro license bound to your NinjaTrader 8 Machine ID.</p>
+      <div class="grid">
+        <div class="pricing-card">
+          <span class="plan-badge">Community</span>
+          <div class="plan-name">Charting &amp; Indicator Suite</div>
+          <div class="plan-price">$0 <span>/ forever</span></div>
+          <p class="plan-desc">Full unified indicator workstation with zero recurring fees.</p>
+          <ul class="plan-list">
+            <li>&#10003; All 413 technical indicators (TA HUB)</li>
+            <li>&#10003; 5 main chart slots + 3 auto-scaled sub-panels</li>
+            <li>&#10003; Multi-timeframe &amp; watchlist switcher</li>
+            <li>&#10003; Integrated macro economic calendar</li>
+          </ul>
+          <a href="https://github.com/xingducai/XQuant-NT8-Workstation" target="_blank" rel="noopener" class="btn btn-secondary btn-full">Download on GitHub</a>
+        </div>
+
+        <div class="pricing-card">
+          <span class="plan-badge">Flexible Access</span>
+          <div class="plan-name">3-Month Pro Pass</div>
+          <div class="plan-price">$89 <span>/ 90 days</span></div>
+          <p class="plan-desc">Full Pro execution and analytics suite for a 90-day trading quarter.</p>
+          <ul class="plan-list">
+            <li>&#10003; Everything in Community Free Tier</li>
+            <li>&#10003; XQ PAD risk-% sizing &amp; OCO brackets</li>
+            <li>&#10003; Breakeven automation &amp; news pause</li>
+            <li>&#10003; Trade Ledger, Quant Stats &amp; MFE/MAE</li>
+          </ul>
+          <a href="https://xquant.gumroad.com/l/xquant-3m?wanted=true" target="_blank" rel="noopener" class="btn btn-primary btn-full">Get 3-Month Pass ($89)</a>
+        </div>
+
+        <div class="pricing-card featured">
+          <span class="plan-badge">Best Value</span>
+          <div class="plan-name">Lifetime Pro License</div>
+          <div class="plan-price">$299 <span>/ one-time</span></div>
+          <p class="plan-desc">Permanent Pro access with no recurring subscriptions or renewal fees.</p>
+          <ul class="plan-list">
+            <li>&#10003; Permanent XQ PAD &amp; Trade Ledger unlock</li>
+            <li>&#10003; All future updates &amp; NT8 compatibility patches</li>
+            <li>&#10003; Bound to 1 primary NT8 Machine ID</li>
+            <li>&#10003; 1 free hardware transfer on PC upgrade</li>
+          </ul>
+          <a href="https://xquant.gumroad.com/l/xquant-lifetime?wanted=true" target="_blank" rel="noopener" class="btn btn-primary btn-full">Get Lifetime License ($299)</a>
+        </div>
+      </div>
+      <p class="plan-note">
+        <strong>Activation &amp; Refund Policy:</strong> Enter your 32-character NinjaTrader 8 Machine ID (<code>Control Center &rarr; Help &rarr; About</code>) at checkout. Licenses are activated on NinjaTrader&rsquo;s official licensing server within 12 hours (typically 1&ndash;2 hours). Because a full-featured 15-day trial is provided prior to purchase, digital licenses are non-refundable once bound and activated on a Machine ID; 14-day refund requests are reviewed in good faith for technical compatibility issues.
+      </p>
+    </section>
+
     <section id="trial" class="section">
       <div class="trial-box">
         <div>
-          <h3>Time-Limited Full-Feature Evaluation</h3>
+          <h3>15-Day Full-Feature Evaluation</h3>
           <p>
-            Evaluate the complete <strong>XQuant Hub Ultra</strong> workstation on NinjaTrader 8 (Simulation or Live) with all 413 indicators and execution modules unlocked. Send your NinjaTrader Machine ID to activate a trial license.
+            Evaluate the complete <strong>XQuant Hub Ultra</strong> workstation on NinjaTrader 8 (Simulation or Live) with all 413 indicators and Pro execution modules unlocked. Send your 32-character NinjaTrader Machine ID to activate your 15-day trial license.
           </p>
         </div>
-        <a href="mailto:g19866997794@gmail.com?subject=XQuant%20Hub%20Ultra%20NT8%20Trial%20Request" class="btn btn-primary">
-          Request Trial License
+        <a href="mailto:g19866997794@gmail.com?subject=XQuant%20Hub%20Ultra%20NT8%2015-Day%20Trial%20Request" class="btn btn-primary">
+          Request 15-Day Trial
         </a>
       </div>
     </section>
