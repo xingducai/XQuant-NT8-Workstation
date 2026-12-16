@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XQuant | XQuant Hub Ultra for NinjaTrader 8</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --badge-bg: #eff6ff;
+      --badge-border: #bfdbfe;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.2rem;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .brand-badge {
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--primary); }
+
+    .hero {
+      padding: 64px 0 48px;
+      text-align: center;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--primary);
+      border: 1px solid var(--badge-border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: 2.35rem;
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 14px;
+    }
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 24px;
+      color: var(--muted);
+      font-size: 1.04rem;
+    }
+    .spec-strip {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+    .spec-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .cta-group {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { background: #f1f5f9; }
+
+    .section {
+      padding: 40px 0;
+    }
+    .section-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 24px;
+      font-size: 0.94rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+    }
+    .card h3 {
+      font-size: 1.04rem;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .trial-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .trial-box h3 { font-size: 1.2rem; margin-bottom: 6px; }
+    .trial-box p { color: var(--muted); font-size: 0.92rem; max-width: 620px; }
+
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 44px 0 32px;
+      margin-top: 44px;
+      font-size: 0.82rem;
+    }
+    .disclosure-title {
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+      margin-top: 20px;
+    }
+    .disclosure-title:first-child { margin-top: 0; }
+    footer p {
+      margin-bottom: 12px;
+      color: #94a3b8;
+      line-height: 1.65;
+    }
+    .footer-bottom {
+      border-top: 1px solid #1e293b;
+      margin-top: 24px;
+      padding-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: #64748b;
+    }
+    .footer-bottom a { color: #93c5fd; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        XQuant <span class="brand-badge">NinjaTrader 8</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#features">Architecture</a>
+        <a href="#trial">Trial License</a>
+        <a href="#disclosure">Risk Disclosure</a>
+        <a href="https://github.com/xingducai/XQuant-NT8-Workstation" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:g19866997794@gmail.com">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="hero-tag">Unified Quantitative Trading Workstation for NinjaTrader 8</span>
+      <h1>XQuant Hub Ultra</h1>
+      <p>
+        A single-workspace trading terminal integrating 413 technical indicators, Smart Money Concepts (SMC) market structure, automated OCO risk execution, and real-time trade ledger analytics without chart clutter.
+      </p>
+      <div class="spec-strip">
+        <span class="spec-pill">Platform: NinjaTrader 8 (C# / NinjaScript)</span>
+        <span class="spec-pill">Modules: 413 Unified Indicators</span>
+        <span class="spec-pill">Slots: 5 Main Overlays + 3 Auto-Scaled Sub-Panels</span>
+      </div>
+      <div class="cta-group">
+        <a href="#trial" class="btn btn-primary">Request Full-Feature Trial</a>
+        <a href="#disclosure" class="btn btn-secondary">Risk Disclosures</a>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2 class="section-title">Workstation Architecture</h2>
+      <p class="section-sub">Engineered to consolidate multi-indicator analysis, position sizing, and execution auditing into one clean chart window.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>413-Indicator Unified Drawer (TA HUB)</h3>
+          <p>Instant keyword search, category filtering (Overlap, Structure, Volume, Momentum, Volatility, Quant), favorites, and inline parameter tuning across 5 main chart slots and 3 independent sub-panels.</p>
+        </div>
+        <div class="card">
+          <h3>Execution &amp; Risk Pad (NT8 PAD)</h3>
+          <p>Risk-percentage or fixed-quantity sizing, automatic OCO Stop Loss / Take Profit bracket calculation, breakeven controls, and instant watchlist instrument switching.</p>
+        </div>
+        <div class="card">
+          <h3>Trade Ledger, Diagnostics &amp; Macro</h3>
+          <p>Real-time open positions, working order controls, persistent closed-trade history, MFE/MAE analytics, inline execution/system diagnostics, and integrated macro calendar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="trial" class="section">
+      <div class="trial-box">
+        <div>
+          <h3>Time-Limited Full-Feature Evaluation</h3>
+          <p>
+            Evaluate the complete <strong>XQuant Hub Ultra</strong> workstation on NinjaTrader 8 (Simulation or Live) with all 413 indicators and execution modules unlocked. Send your NinjaTrader Machine ID to activate a trial license.
+          </p>
+        </div>
+        <a href="mailto:g19866997794@gmail.com?subject=XQuant%20Hub%20Ultra%20NT8%20Trial%20Request" class="btn btn-primary">
+          Request Trial License
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="disclosure">
+    <div class="container">
+      <div class="disclosure-title">Risk Disclosure</div>
+      <p>
+        Futures and forex trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment. Risk capital is money that can be lost without jeopardizing ones’ financial security or life style. Only risk capital should be used for trading and only those with sufficient risk capital should consider trading. Past performance is not necessarily indicative of future results.
+      </p>
+
+      <div class="disclosure-title">Hypothetical Performance Disclosure</div>
+      <p>
+        Hypothetical performance results have many inherent limitations, some of which are described below. No representation is being made that any account will or is likely to achieve profits or losses similar to those shown; in fact, there are frequently sharp differences between hypothetical performance results and the actual results subsequently achieved by any particular trading program. One of the limitations of hypothetical performance results is that they are generally prepared with the benefit of hindsight. In addition, hypothetical trading does not involve financial risk, and no hypothetical trading record can completely account for the impact of financial risk of actual trading. For example, the ability to withstand losses or to adhere to a particular trading program in spite of trading losses are material points which can also adversely affect actual trading results. There are numerous other factors related to the markets in general or to the implementation of any specific trading program which cannot be fully accounted for in the preparation of hypothetical performance results and all which can adversely affect trading results.
+      </p>
+
+      <div class="disclosure-title">Software &amp; Platform Notice</div>
+      <p>
+        XQuant provides analytical software tools and workspace utilities solely for informational and educational purposes and does not provide personalized investment, financial, or brokerage advice. NinjaTrader&reg; is a registered trademark of NinjaTrader Group, LLC. Neither NinjaTrader Group, LLC nor any of its affiliates endorse, sponsor, or guarantee XQuant products or services.
+      </p>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 XQuant. All rights reserved.</span>
+        <span>Support &amp; Licensing: <a href="mailto:g19866997794@gmail.com">g19866997794@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
