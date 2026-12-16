@@ -4,7 +4,7 @@ Institutional-grade risk execution, persistent trade analytics, and multi-timefr
 
 - **3-Month Pro Pass ($89):** [https://xquant.gumroad.com/l/xquant-3m?wanted=true](https://xquant.gumroad.com/l/xquant-3m?wanted=true)
 - **Lifetime Pro License ($299):** [https://xquant.gumroad.com/l/xquant-lifetime?wanted=true](https://xquant.gumroad.com/l/xquant-lifetime?wanted=true)
-- **Support & Inquiries:** `support@xquant.io`
+- **Support & Inquiries:** `g19866997794@gmail.com`
 
 ---
 
