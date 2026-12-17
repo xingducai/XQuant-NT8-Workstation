@@ -330,7 +330,7 @@
       </div>
       <div class="cta-group">
         <a href="#pricing" class="btn btn-primary">View Pro Licensing</a>
-        <a href="#trial" class="btn btn-secondary">Request 15-Day Trial</a>
+        <a href="https://github.com/xingducai/XQuant-NT8-Workstation/releases" target="_blank" rel="noopener" class="btn btn-secondary">Download 15-Day Trial</a>
       </div>
     </section>
 
@@ -355,7 +355,7 @@
 
     <section id="pricing" class="section">
       <h2 class="section-title">Licensing &amp; Plans</h2>
-      <p class="section-sub">Start with the permanently free charting suite or unlock institutional risk execution and analytics with a Pro license bound to your NinjaTrader 8 Machine ID.</p>
+      <p class="section-sub">Start with an instant 15-day full-feature trial—no Machine ID or email request required—then keep free charting indicators or unlock Pro modules after trial expiration.</p>
       <div class="grid">
         <div class="pricing-card">
           <span class="plan-badge">Community</span>
@@ -368,7 +368,7 @@
             <li>&#10003; Multi-timeframe &amp; watchlist switcher</li>
             <li>&#10003; Integrated macro economic calendar</li>
           </ul>
-          <a href="https://github.com/xingducai/XQuant-NT8-Workstation" target="_blank" rel="noopener" class="btn btn-secondary btn-full">Download on GitHub</a>
+          <a href="https://github.com/xingducai/XQuant-NT8-Workstation/releases" target="_blank" rel="noopener" class="btn btn-secondary btn-full">Download Installer</a>
         </div>
 
         <div class="pricing-card">
@@ -382,7 +382,7 @@
             <li>&#10003; Breakeven automation &amp; news pause</li>
             <li>&#10003; Trade Ledger, Quant Stats &amp; MFE/MAE</li>
           </ul>
-          <a href="https://xquant.gumroad.com/l/xquant-3m?wanted=true" target="_blank" rel="noopener" class="btn btn-primary btn-full">Get 3-Month Pass ($89)</a>
+          <a href="https://xquant.gumroad.com/l/xquant-3m?wanted=true" data-gumroad-base="https://xquant.gumroad.com/l/xquant-3m?wanted=true" target="_blank" rel="noopener" class="btn btn-primary btn-full">Get 3-Month Pass ($89)</a>
         </div>
 
         <div class="pricing-card featured">
@@ -393,14 +393,14 @@
           <ul class="plan-list">
             <li>&#10003; Permanent XQ PAD &amp; Trade Ledger unlock</li>
             <li>&#10003; All future updates &amp; NT8 compatibility patches</li>
-            <li>&#10003; Bound to 1 primary NT8 Machine ID</li>
+            <li>&#10003; Bound to 1 primary workstation fingerprint</li>
             <li>&#10003; 1 free hardware transfer on PC upgrade</li>
           </ul>
-          <a href="https://xquant.gumroad.com/l/xquant-lifetime?wanted=true" target="_blank" rel="noopener" class="btn btn-primary btn-full">Get Lifetime License ($299)</a>
+          <a href="https://xquant.gumroad.com/l/xquant-lifetime?wanted=true" data-gumroad-base="https://xquant.gumroad.com/l/xquant-lifetime?wanted=true" target="_blank" rel="noopener" class="btn btn-primary btn-full">Get Lifetime License ($299)</a>
         </div>
       </div>
       <p class="plan-note">
-        <strong>Activation &amp; Refund Policy:</strong> Enter your 32-character NinjaTrader 8 Machine ID (<code>Control Center &rarr; Help &rarr; About</code>) at checkout. Licenses are activated on NinjaTrader&rsquo;s official licensing server within 12 hours (typically 1&ndash;2 hours). Because a full-featured 15-day trial is provided prior to purchase, digital licenses are non-refundable once bound and activated on a Machine ID; 14-day refund requests are reviewed in good faith for technical compatibility issues.
+        <strong>Activation &amp; Refund Policy:</strong> When launched from the in-app lock screen, your Machine Fingerprint is automatically pre-filled at checkout. Licenses are issued and activated within 12 hours (typically 1&ndash;2 hours). Because a full-featured 15-day trial starts automatically upon installation, digital licenses are non-refundable once activated; 14-day refund requests are reviewed in good faith for technical compatibility issues.
       </p>
     </section>
 
@@ -409,11 +409,11 @@
         <div>
           <h3>15-Day Full-Feature Evaluation</h3>
           <p>
-            Evaluate the complete <strong>XQuant Hub Ultra</strong> workstation on NinjaTrader 8 (Simulation or Live) with all 413 indicators and Pro execution modules unlocked. Send your 32-character NinjaTrader Machine ID to activate your 15-day trial license.
+            Download and import <strong>XQuant Hub Ultra</strong> into NinjaTrader 8 (Simulation or Live) to start your 15-day full-feature trial automatically—all 413 indicators and Pro execution modules unlocked right out of the box, with no Machine ID or email request required.
           </p>
         </div>
-        <a href="mailto:g19866997794@gmail.com?subject=XQuant%20Hub%20Ultra%20NT8%2015-Day%20Trial%20Request" class="btn btn-primary">
-          Request 15-Day Trial
+        <a href="https://github.com/xingducai/XQuant-NT8-Workstation/releases" target="_blank" rel="noopener" class="btn btn-primary">
+          Download 15-Day Trial
         </a>
       </div>
     </section>
@@ -443,5 +443,19 @@
     </div>
   </footer>
 
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const fp = (params.get("fp") || params.get("machine_fingerprint") || "").trim();
+      if (!fp) return;
+
+      document.querySelectorAll("a[data-gumroad-base]").forEach(function (link) {
+        const url = new URL(link.getAttribute("data-gumroad-base"));
+        url.searchParams.set("wanted", "true");
+        url.searchParams.set("machine_fingerprint", fp);
+        link.href = url.toString();
+      });
+    })();
+  </script>
 </body>
 </html>
