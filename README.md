@@ -7,7 +7,6 @@ Structured risk execution, persistent trade analytics, and multi-timeframe techn
 - **Lifetime Pro License ($299):** [https://xquant.gumroad.com/l/xquant-lifetime?wanted=true](https://xquant.gumroad.com/l/xquant-lifetime?wanted=true)
 - **Support & License Inquiries:** `g19866997794@gmail.com`
 
-![XQuant Hub Ultra Main Chart Interface](assets/main-chart.png)
 
 ---
 
