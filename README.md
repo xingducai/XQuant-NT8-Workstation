@@ -2,11 +2,10 @@
 
 Structured risk execution, persistent trade analytics, and multi-timeframe technical analysis workstation built for **NinjaTrader 8**.
 
-- **Free Download (Latest Release — v2026.12.1.0 Build 1):** `XQuantHubUltra_2026.12.1.0_Build1.zip` *(Available in the **Releases** tab of this repository)*
+- **Free Download (Latest Release — v2026.12.29.0 Build 1):** `XQuantHubUltra_2026.12.29_Build1.zip` *(Available in the **Releases** tab of this repository)*
 - **3-Month Pro Pass ($89):** [https://xquant.gumroad.com/l/xquant-3m?wanted=true](https://xquant.gumroad.com/l/xquant-3m?wanted=true)
 - **Lifetime Pro License ($299):** [https://xquant.gumroad.com/l/xquant-lifetime?wanted=true](https://xquant.gumroad.com/l/xquant-lifetime?wanted=true)
 - **Support & License Inquiries:** `g19866997794@gmail.com`
-
 
 ---
 
@@ -20,7 +19,7 @@ Start with the **Free Tier** plus a **15-day full-featured Pro trial**—no cred
 
 - **XQ PAD (Risk & Execution Suite)**
   - Account risk-percentage-based position sizing calculation.
-  - One-click OCO stop-loss and take-profit bracket execution.
+  - One-click OCO stop-loss and take-profit bracket execution with smooth **drag-to-adjust SL/TP directly on the chart**.
   - Breakeven automation, trailing controls, and macro news window pause tools.
 - **Trade Ledger & Quant Analytics**
   - Persistent trade history with `POSITIONS`, `CLOSED`, and `ANALYTICS` views.
@@ -50,7 +49,7 @@ Start with the **Free Tier** plus a **15-day full-featured Pro trial**—no cred
 
 ## Installation & Quick Start
 
-1. **Download & Import:** Download `XQuantHubUltra_2026.12.1.0_Build1.zip` from **Releases**. In NinjaTrader 8 Control Center, go to **Tools → Import → NinjaScript Add-On...** and select the `.zip` file.
+1. **Download & Import:** Download `XQuantHubUltra_2026.12.29_Build1.zip` from **Releases**. In NinjaTrader 8 Control Center, go to **Tools → Import → NinjaScript Add-On...** and select the `.zip` file.
 2. **Restart NinjaTrader 8:** Restart NinjaTrader 8 once the import confirmation dialog appears.
 3. **Launch on Chart:** Open a Chart and add **`XQuantUltraChart`** from Indicators (or launch **`XQuant Hub Ultra`** from the **New** menu). Your free workspace and 15-day Pro trial activate immediately.
 
