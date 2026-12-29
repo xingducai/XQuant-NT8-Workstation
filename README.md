@@ -41,7 +41,7 @@ Start with the **Free Tier** plus a **15-day full-featured Pro trial**—no cred
 | Breakeven Automation & Macro News Pause | — | Included | Included |
 | Trade Ledger, Quant Stats & MFE/MAE Diagnostics | — | Included | Included |
 | Snapshot (`Shot`) & Ledger Export (`Export`) | — | Included | Included |
-| License Verification | None Required | Offline RSA-2048 Key | Offline RSA-2048 Key |
+| License Verification | None Required | RSA-2048 License Key | RSA-2048 License Key |
 | License Duration | Free (Forever) | 90 Days | Permanent (One-Time) |
 | Updates & NT8 Compatibility Patches | Included | Included (Active Term) | Included |
 
@@ -53,18 +53,18 @@ Start with the **Free Tier** plus a **15-day full-featured Pro trial**—no cred
 2. **Restart NinjaTrader 8:** Restart NinjaTrader 8 once the import confirmation dialog appears.
 3. **Launch on Chart:** Open a Chart and add **`XQuantUltraChart`** from Indicators (or launch **`XQuant Hub Ultra`** from the **New** menu). Your free workspace and 15-day Pro trial activate immediately.
 
-### Upgrading to Pro (Offline License Activation)
+### Upgrading to Pro (License Activation)
 
 1. **Copy Your Machine Fingerprint:** Open the **Licensing & Plans** screen inside XQuant Hub Ultra and copy your **Machine Fingerprint**.
 2. **Complete Checkout:** Select either the [3-Month Pro Pass ($89)](https://xquant.gumroad.com/l/xquant-3m?wanted=true) or [Lifetime Pro License ($299)](https://xquant.gumroad.com/l/xquant-lifetime?wanted=true) and submit your Machine Fingerprint in the checkout field.
-3. **Paste Your License Key:** Once your signed offline license key arrives via email (typically within 1–2 hours, and up to 12 hours), paste it into the **Licensing & Plans** activation box to unlock Pro features—no constant online check-in required.
+3. **Paste Your License Key:** Once your license key arrives via email (typically within 1–2 hours, and up to 12 hours), paste it into the **Licensing & Plans** activation box to unlock Pro features.
 
 ---
 
 ## Refund & Support Policy
 
 - A **15-day full-featured trial** is included before purchase so you can verify compatibility with your NinjaTrader 8 version, broker connection, and data feed.
-- A 14-day refund window applies for good-faith technical compatibility issues on NinjaTrader 8; once a signed license key is issued for a Machine Fingerprint, refunds are not issued for change of mind or trading losses.
+- A 14-day refund window applies for good-faith technical compatibility issues on NinjaTrader 8; once a license key is issued for a Machine Fingerprint, refunds are not issued for change of mind or trading losses.
 - One complimentary Machine Fingerprint transfer is supported if you upgrade or replace your trading workstation. Contact `g19866997794@gmail.com` with your purchase receipt for assistance.
 
 ---
