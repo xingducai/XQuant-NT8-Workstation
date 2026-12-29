@@ -3,8 +3,8 @@
 Structured risk execution, persistent trade analytics, and multi-timeframe technical analysis workstation built for **NinjaTrader 8**.
 
 - **Free Download (Latest Release — v2026.12.29.0 Build 1):** `XQuantHubUltra_2026.12.29_Build1.zip` *(Available in the **Releases** tab of this repository)*
-- **3-Month Ultra Pass ($89):** [https://xingdu.gumroad.com/l/xquant-3m?wanted=true](https://xingdu.gumroad.com/l/xquant-3m?wanted=true)
-- **Lifetime Ultra License ($299):** [https://xingdu.gumroad.com/l/xquant-lifetime?wanted=true](https://xingdu.gumroad.com/l/xquant-lifetime?wanted=true)
+- **3-Month Ultra Pass ($89):** [https://xquant.gumroad.com/l/xquant-3m?wanted=true](https://xquant.gumroad.com/l/xquant-3m?wanted=true)
+- **Lifetime Ultra License ($299):** [https://xquant.gumroad.com/l/xquant-lifetime?wanted=true](https://xquant.gumroad.com/l/xquant-lifetime?wanted=true)
 - **Support & License Inquiries:** `g19866997794@gmail.com`
 
 ---
@@ -56,7 +56,7 @@ Start with the **Free Tier** plus a **15-day full-featured Pro trial**—no cred
 ### Upgrading to Pro (License Activation)
 
 1. **Copy Your Machine Fingerprint:** Open the **Licensing & Plans** screen inside XQuant Hub Ultra and copy your **Machine Fingerprint**.
-2. **Complete Checkout:** Select either the [3-Month Ultra Pass ($89)](https://xingdu.gumroad.com/l/xquant-3m?wanted=true) or [Lifetime Ultra License ($299)](https://xingdu.gumroad.com/l/xquant-lifetime?wanted=true) and submit your Machine Fingerprint in the checkout field.
+2. **Complete Checkout:** Select either the [3-Month Ultra Pass ($89)](https://xquant.gumroad.com/l/xquant-3m?wanted=true) or [Lifetime Ultra License ($299)](https://xquant.gumroad.com/l/xquant-lifetime?wanted=true) and submit your Machine Fingerprint in the checkout field.
 3. **Paste Your License Key:** Once your license key arrives via email (typically within 1–2 hours, and up to 12 hours), paste it into the **Licensing & Plans** activation box to unlock Pro features.
 
 ---
